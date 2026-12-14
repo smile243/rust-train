@@ -16,7 +16,13 @@ const BOOKS: &[(&str, &str, &str, &str)] = &[
     (
         "csharp-book",
         "Rust for C# Programmers",
-        "Best for Swift / C# / Java developers",
+        "Best for Swift / C# developers",
+        "bridge",
+    ),
+    (
+        "java-book",
+        "Java 程序员的 Rust 教程",
+        "从 JVM 引用到所有权，从 Stream 到迭代器，以及 JNI 互操作",
         "bridge",
     ),
     (

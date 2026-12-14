@@ -36,7 +36,7 @@ the book sources and the `xtask` crate.
 Two stages:
 
 1. **builder** (`rust:1-slim-bookworm`) installs `mdbook` and `mdbook-mermaid`,
-   then runs `cargo xtask build`, which builds all seven books into `site/`
+   then runs `cargo xtask build`, which builds all books into `site/`
    along with the generated landing page.
 2. **runtime** (`nginxinc/nginx-unprivileged:alpine`) serves `site/` on port
    8080. No Rust toolchain, no mdbook, no book sources in the final image.
